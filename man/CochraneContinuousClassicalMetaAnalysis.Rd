@@ -48,8 +48,13 @@ CochraneContinuousClassicalMetaAnalysis(
   targetGroup = list(),
   textSearch = "",
   topicsSelected = list(types = list(), value = list()),
-  trimFillAnalysis = FALSE
+  trimFillAnalysis = FALSE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Classical Continuous Outcomes
