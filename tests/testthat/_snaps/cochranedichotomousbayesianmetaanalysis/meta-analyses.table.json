@@ -1,0 +1,34 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nStudies": 2,
+      "titleMetaAnalysis": "Numbers of responders",
+      "year": 2002
+    }
+  ],
+  "footnotes": [],
+  "name": "selectedOverviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "titleMetaAnalysis",
+        "title": "Meta-Analysis",
+        "type": "string"
+      },
+      {
+        "name": "year",
+        "title": "Year",
+        "type": "integer"
+      },
+      {
+        "name": "nStudies",
+        "title": "Number of studies",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Meta-Analyses"
+}
