@@ -1,0 +1,39 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "nStudies": 1,
+      "titleMetaAnalysis": "Number of days delivery delayed",
+      "year": 2015
+    },
+    {
+      "nStudies": 5,
+      "titleMetaAnalysis": "Number of days delivery delayed",
+      "year": 2015
+    }
+  ],
+  "footnotes": [],
+  "name": "selectedOverviewTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "titleMetaAnalysis",
+        "title": "Meta-Analysis",
+        "type": "string"
+      },
+      {
+        "name": "year",
+        "title": "Year",
+        "type": "integer"
+      },
+      {
+        "name": "nStudies",
+        "title": "Number of studies",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Meta-Analyses"
+}

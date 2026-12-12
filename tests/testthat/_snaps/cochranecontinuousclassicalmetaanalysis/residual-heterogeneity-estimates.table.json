@@ -1,0 +1,41 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "est": 3.5240863067470354,
+      "name": "τ²"
+    },
+    {
+      "est": 1.8772549924682675,
+      "name": "τ"
+    },
+    {
+      "est": 98.95411054662523,
+      "name": "I² (%)"
+    },
+    {
+      "est": 95.61239926201512,
+      "name": "H²"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_residualTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Residual Heterogeneity Estimates"
+}
