@@ -1,5 +1,86 @@
 context("Cochrane Classical Continuous Outcomes")
 
+# Ethanol search with an added study ----
+options <- analysisOptions("CochraneContinuousClassicalMetaAnalysis")
+options$savePath <- ""
+options$addStudy <- TRUE
+options$additionalStudies <- list(list(effectSizeSe = "0.10", effectSize = "0.15", lCI = "", n1 = "",
+                                       n2 = "", name = "#", studyLabel = "New Study XXX", uCI = "",
+                                       x1 = "", x2 = ""))
+options$analyzeAs <- "logOr"
+options$analyzeData <- "pooled"
+options$binWidthType <- "sturges"
+options$distPlotDensity <- FALSE
+options$distPlotRug <- FALSE
+options$forestPlot <- TRUE
+options$forestPlotOrder <- "yearDescending"
+options$funnelPlot <- FALSE
+options$funnelPlotAsymmetryTest <- FALSE
+options$keywordsSearch <- ""
+options$keywordsSelected <- list()
+options$method <- "Restricted ML"
+options$modelFit <- FALSE
+options$numberOfBins <- 30
+options$plotEffectSizes <- FALSE
+options$plotResidualsCovariates <- FALSE
+options$plotResidualsDependent <- FALSE
+options$plotResidualsPredicted <- FALSE
+options$plotResidualsQQ <- TRUE
+options$plotSampleSizes <- FALSE
+options$rSquaredChange <- FALSE
+options$regressionCoefficientsConfidenceIntervals <- FALSE
+options$regressionCoefficientsConfidenceIntervalsInterval <- 0.95
+options$regressionCoefficientsCovarianceMatrix <- FALSE
+options$regressionCoefficientsEstimates <- TRUE
+options$residualsCasewiseDiagnostics <- FALSE
+options$residualsParameters <- TRUE
+options$reviews <- list(
+  list(
+    value = "[Ethanol for preventing preterm birth in threatened preterm labor] Ethanol versus placebo/control",
+    metaAnalyses = list(list(checkMeta = TRUE, value = "Number of days delivery delayed"))
+  ),
+  list(
+    value = "[Ethanol for preventing preterm birth in threatened preterm labor] Ethanol versus other tocolytic drug",
+    metaAnalyses = list(list(checkMeta = TRUE, value = "Number of days delivery delayed"))
+  )
+)
+options$selectionType <- "selectionTextSearch"
+options$showLabels <- TRUE
+options$estimateTest <- "z"
+options$textSearch <- "ethanol"
+options$topicsSelected <- list()
+options$trimFillPlot <- FALSE
+set.seed(1)
+dataset <- NULL
+results <- runAnalysis("CochraneContinuousClassicalMetaAnalysis", dataset, options)
+
+
+test_that("Coefficients table results match", {
+  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]]
+  jaspTools::expect_snapshot_table(table, "coefficients")
+})
+
+test_that("Fixed and Random Effects table results match", {
+  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_fixRandTable"]]
+  jaspTools::expect_snapshot_table(table, "fixed-and-random-effects")
+})
+
+test_that("Forest Plot matches", {
+  plotName <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_plots"]][["collection"]][["modelContainer_plots_forest"]][["data"]]
+  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  jaspTools::expect_equal_plots(testPlot, "forest-plot-2")
+})
+
+test_that("Residual Heterogeneity Estimates table results match", {
+  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_residualTable"]]
+  jaspTools::expect_snapshot_table(table, "residual-heterogeneity-estimates")
+})
+
+test_that("Meta-Analyses table results match", {
+  table <- results[["results"]][["selectedOverviewTable"]]
+  jaspTools::expect_snapshot_table(table, "meta-analyses")
+})
+
 # Topics & individual ----
 options <- analysisOptions("CochraneContinuousClassicalMetaAnalysis")
 options$savePath <- ""
@@ -552,87 +633,4 @@ test_that("Meta-Analyses table results match", {
                                  list(30, "Abatacept (2 mg/kg and 10 mg/kg) + DMARDs/biologic versus placebo + DMARDs/biologic",
                                       2009, 2, "Abatacept (2 mg/kg) + etanercept versus placebo + etanercept",
                                       2009))
-})
-# Search & adding estimates ----
-options <- analysisOptions("CochraneContinuousClassicalMetaAnalysis")
-options$savePath <- ""
-options$addStudy <- TRUE
-options$additionalStudies <- list(list(effectSE = "0.10", effectSize = "0.15", lCI = "", n1 = "",
-                                       n2 = "", name = "#", titleStudy = "New Study XXX", uCI = "",
-                                       x1 = "", x2 = ""))
-options$analyzeAs <- "OR"
-options$analyzeData <- "pooled"
-options$binWidthType <- "sturges"
-options$distPlotDensity <- FALSE
-options$distPlotRug <- FALSE
-options$forestPlot <- TRUE
-options$forestPlotOrder <- "yearDescending"
-options$funnelPlot <- FALSE
-options$funnelPlotAsymmetryTest <- FALSE
-options$keywordsSearch <- ""
-options$keywordsSelected <- list()
-options$method <- "Restricted ML"
-options$modelFit <- FALSE
-options$numberOfBins <- 30
-options$plotEffectSizes <- FALSE
-options$plotResidualsCovariates <- FALSE
-options$plotResidualsDependent <- FALSE
-options$plotResidualsPredicted <- FALSE
-options$plotResidualsQQ <- TRUE
-options$plotSampleSizes <- FALSE
-options$rSquaredChange <- FALSE
-options$regressionCoefficientsConfidenceIntervals <- FALSE
-options$regressionCoefficientsConfidenceIntervalsInterval <- 0.95
-options$regressionCoefficientsCovarianceMatrix <- FALSE
-options$regressionCoefficientsEstimates <- TRUE
-options$residualsCasewiseDiagnostics <- FALSE
-options$residualsParameters <- TRUE
-options$reviews <- list(list(metaAnalyses = list(list(check = TRUE, value = "Ethanol versus placebo/control"),
-                                                 list(check = TRUE, value = "Ethanol versus other tocolytic drug")),
-                             value = "Ethanol for preventing preterm birth in threatened preterm labor"))
-options$selectionType <- "selectionTextSearch"
-options$showLabels <- TRUE
-options$test <- "z"
-options$textSearch <- "ethanol"
-options$topicsSelected <- list()
-options$trimFillPlot <- FALSE
-set.seed(1)
-dataset <- NULL
-results <- runAnalysis("CochraneContinuousClassicalMetaAnalysis", dataset, options)
-
-
-test_that("Coefficients table results match", {
-  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.639976445378039, "intercept", 0.371239290354961, 0.715733715316363,
-                                      0.894154392454687))
-})
-
-test_that("Fixed and Random Effects table results match", {
-  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_fixRandTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, "Omnibus test of Model Coefficients", 0.371239290354961, 0.799512077546011,
-                                      6, "Test of Residual Heterogeneity", 2.78578296305851e-52, 255.464557611796
-                                 ))
-})
-
-test_that("Forest Plot matches", {
-  plotName <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_plots"]][["collection"]][["modelContainer_plots_forest"]][["data"]]
-  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "forest-plot-2")
-})
-
-test_that("Residual Heterogeneity Estimates table results match", {
-  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_residualTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(3.52408630674703, "<unicode><unicode><unicode><unicode>", 1.87725499246827,
-                                      "<unicode><unicode>", 98.9541105466252, "I<unicode><unicode> (%)",
-                                      95.6123992620151, "H<unicode><unicode>"))
-})
-
-test_that("Meta-Analyses table results match", {
-  table <- results[["results"]][["selectedOverviewTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, "Ethanol versus placebo/control", 2015, 5, "Ethanol versus other tocolytic drug",
-                                      2015))
 })

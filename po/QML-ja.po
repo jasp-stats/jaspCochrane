@@ -533,7 +533,7 @@ msgstr "DerSimonian-Laird法"
 
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Hedges"
-msgstr "ヘッジ(Hedges)"
+msgstr "ヘッジズ(Hedges)"
 
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Hunter-Schmidt"
