@@ -2,548 +2,594 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspCochrane 0.95.0\n"
 "POT-Creation-Date: 2025-06-21 03:52\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspcochrane-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "The prior lower bound is not smaller than the upper bound."
-msgstr ""
+msgstr "Eeljaotuse alumine piir ei ole väiksem kui ülemine piir."
 
 msgid "Your prior contains negative values."
-msgstr ""
+msgstr "Teie eeljaotus sisaldab negatiivseid väärtusi."
 
 msgid "Your prior contains positive values."
-msgstr ""
+msgstr "Teie eeljaotus sisaldab positiivseid väärtusi."
 
 msgid "No positive numbers found in %s"
-msgstr ""
+msgstr "Tunnusest %s ei leitud positiivseid arve"
 
 msgid "No negative numbers found in %s"
-msgstr ""
+msgstr "Tunnusest %s ei leitud negatiivseid arve"
 
 msgid "The 95%% CI Lower Bound must be smaller than the Upper Bound."
-msgstr ""
+msgstr "95%% usaldusvahemiku alumine piir peab olema väiksem kui ülemine piir."
 
 msgid "You cannot set all the prior model probabilties to zero."
-msgstr ""
+msgstr "Kõiki mudelite eeltõenäosusi ei saa seada nulliks."
 
 msgid "The model could not be fit. Please check the following: Do you have at least n=2 studies? If the prior is truncated, is it consistent with the data (when most effect sizes are negative, the analysis may not work when the prior is constrained to be postive)?"
 msgstr ""
+"Mudelit ei õnnestunud sobitada. Kontrollige järgmist: kas teil on vähemalt n "
+"= 2 uuringut? Kui eeljaotus on kärbitud, kas see on andmetega kooskõlas (kui "
+"enamik efekti suurusi on negatiivsed, ei pruugi analüüs töötada, kui "
+"eeljaotus on piiratud positiivsetele väärtustele)?"
 
 msgid "Posterior Estimates per Model"
-msgstr ""
+msgstr "Järeljaotuse hinnangud mudelite kaupa"
 
 msgid "BF%1$s%2$s"
-msgstr ""
+msgstr "BF%1$s%2$s"
 
 msgid "Log(BF%1$s%2$s)"
-msgstr ""
+msgstr "Log(BF%1$s%2$s)"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "95%% Credible Interval"
-msgstr ""
+msgstr "95%% usutavusvahemik"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "Averaged"
-msgstr ""
+msgstr "Keskmistatud"
 
 msgid "Fixed effects"
-msgstr ""
+msgstr "Fikseeritud efektid"
 
 msgid "Random effects"
-msgstr ""
+msgstr "Juhuslikud efektid"
 
 msgid "Ordered effects"
-msgstr ""
+msgstr "Järjestatud efektid"
 
 msgid "%1$s and %2$s are the group-level effect size and standard deviation, respectively."
-msgstr ""
+msgstr "%1$s ja %2$s on vastavalt rühmataseme efekti suurus ja standardhälve."
 
 msgid "%s is the group-level effect size."
-msgstr ""
+msgstr "%s on rühmataseme efekti suurus."
 
 msgid "Bayes factor of the random effects H%1$s over the fixed effects H%1$s."
 msgstr ""
+"Juhuslike efektide H%1$s Bayesi faktor fikseeritud efektide H%1$s suhtes."
 
 msgid "Posterior estimates are based on the models that assume an effect to be present. The Bayes factor is based on all four models: fixed effects H%2$s & random effects H%2$s over the fixed effects H%1$s & random effects H%1$s."
 msgstr ""
+"Järeljaotuse hinnangud põhinevad mudelitel, mis eeldavad efekti olemasolu. "
+"Bayesi faktor põhineb kõigil neljal mudelil: fikseeritud efektide H%2$s ja "
+"juhuslike efektide H%2$s võrreldes fikseeritud efektide H%1$s ja juhuslike "
+"efektide H%1$s-ga."
 
 msgid "Model averaged posterior estimates for %3$s are not yet available, but will be added in the future. The Bayes factor is based on all four models: random effects H%1$s & H%2$s over the fixed effects H%1$s & H%2$s."
 msgstr ""
+"Mudelite üle keskmistatud järeljaotuse hinnangud %3$s jaoks pole veel "
+"saadaval, kuid lisatakse tulevikus. Bayesi faktor põhineb kõigil neljal "
+"mudelil: juhuslike efektide H%1$s ja H%2$s võrreldes fikseeritud efektide "
+"H%1$s ja H%2$s-ga."
 
 msgid "Bayes factor of the (unconstrained/constrained) random effects H%1$s over the fixed effects H%1$s."
 msgstr ""
+"(Piiranguteta/piirangutega) juhuslike efektide H%1$s Bayesi faktor "
+"fikseeritud efektide H%1$s suhtes."
 
 msgid "Bayes factor of the fixed effects H%1$s over the random effects H%1$s."
 msgstr ""
+"Fikseeritud efektide H%1$s Bayesi faktor juhuslike efektide H%1$s suhtes."
 
 msgid "Model averaged posterior estimates are based on the models that assume an effect to be present. The Bayes factor is based on all four models: fixed effects H%1$s & random effects H%1$s over the fixed effects H%2$s & random effects H%2$s."
 msgstr ""
+"Mudelite üle keskmistatud järeljaotuse hinnangud põhinevad mudelitel, mis "
+"eeldavad efekti olemasolu. Bayesi faktor põhineb kõigil neljal mudelil: "
+"fikseeritud efektide H%1$s ja juhuslike efektide H%1$s võrreldes fikseeritud "
+"efektide H%2$s ja juhuslike efektide H%2$s-ga."
 
 msgid "Model averaged posterior estimates for %3$s are not yet available, but will be added in the future. The Bayes factor is based on all four models: fixed effects H%1$s & H%2$s over the random effects H%1$s & H%2$s."
 msgstr ""
+"Mudelite üle keskmistatud järeljaotuse hinnangud %3$s jaoks pole veel "
+"saadaval, kuid lisatakse tulevikus. Bayesi faktor põhineb kõigil neljal "
+"mudelil: fikseeritud efektide H%1$s ja H%2$s võrreldes juhuslike efektide "
+"H%1$s ja H%2$s-ga."
 
 msgid "Bayes factor of the fixed effects H%1$s over the (unconstrained/constrained) random effects H%1$s."
 msgstr ""
+"Fikseeritud efektide H%1$s Bayesi faktor (piiranguteta/piirangutega) "
+"juhuslike efektide H%1$s suhtes."
 
 msgid "Bayes factor of the ordered effects H%1$s over the fixed effects H%2$s. The Bayes factor for the ordered effects H%1$s versus the unconstrained (random) effects H%1$s model is %3$.3f."
 msgstr ""
+"Järjestatud efektide H%1$s Bayesi faktor fikseeritud efektide H%2$s suhtes. "
+"Järjestatud efektide H%1$s Bayesi faktor piiranguteta (juhuslike) efektide "
+"H%1$s mudeli suhtes on %3$.3f."
 
 msgid "Bayes factor of the fixed effects H%2$s over the ordered effects H%1$s. The Bayes factor for the unconstrained (random) effects H%1$s versus the ordered effects H%1$s model is %3$.3f."
 msgstr ""
+"Fikseeritud efektide H%2$s Bayesi faktor järjestatud efektide H%1$s suhtes. "
+"Piiranguteta (juhuslike) efektide H%1$s Bayesi faktor järjestatud efektide "
+"H%1$s mudeli suhtes on %3$.3f."
 
 msgid "Model Probabilities"
-msgstr ""
+msgstr "Mudelite tõenäosused"
 
 msgid "Prior"
-msgstr ""
+msgstr "Eeljaotus"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid "Fixed H%s"
-msgstr ""
+msgstr "Fikseeritud H%s"
 
 msgid "Random H%s"
-msgstr ""
+msgstr "Juhuslik H%s"
 
 msgid "Ordered H%s"
-msgstr ""
+msgstr "Järjestatud H%s"
 
 msgid "Effect Sizes per Study"
-msgstr ""
+msgstr "Efekti suurused uuringute kaupa"
 
 msgid "Observed"
-msgstr ""
+msgstr "Vaadeldud"
 
 msgid "Estimated"
-msgstr ""
+msgstr "Hinnatud"
 
 msgid "Study"
-msgstr ""
+msgstr "Uuring"
 
 msgid "Posterior mean and 95%% credible interval estimates from the random effects model."
 msgstr ""
+"Järeljaotuse keskmine ja 95%% usutavusvahemiku hinnangud juhuslike efektide "
+"mudelist."
 
 msgid "Posterior mean and 95%% credible interval estimates from the constrained random effects model."
 msgstr ""
+"Järeljaotuse keskmine ja 95%% usutavusvahemiku hinnangud piirangutega "
+"juhuslike efektide mudelist."
 
 msgid "Effect Size"
-msgstr ""
+msgstr "Efekti suurus"
 
 msgid "Heterogeneity"
-msgstr ""
+msgstr "Heterogeensus"
 
 msgid "Effect size"
-msgstr ""
+msgstr "Efekti suurus"
 
 msgid "Density"
-msgstr ""
+msgstr "Tihedus"
 
 msgid "Prior and Posteriors"
-msgstr ""
+msgstr "Eeljaotus ja järeljaotused"
 
 msgid "Fixed H"
-msgstr ""
+msgstr "Fikseeritud H"
 
 msgid "Random H"
-msgstr ""
+msgstr "Juhuslik H"
 
 msgid "Averaged H"
-msgstr ""
+msgstr "Keskmistatud H"
 
 msgid "Prior H"
-msgstr ""
+msgstr "Eeljaotus H"
 
 msgid "Ordered H"
-msgstr ""
+msgstr "Järjestatud H"
 
 msgid "Forest Plot"
-msgstr ""
+msgstr "Metsagraafik"
 
 msgid "Observed study effects"
-msgstr ""
+msgstr "Vaadeldud uuringuefektid"
 
 msgid "Estimated study effects"
-msgstr ""
+msgstr "Hinnatud uuringuefektid"
 
 msgid "Observed and estimated study effects"
-msgstr ""
+msgstr "Vaadeldud ja hinnatud uuringuefektid"
 
 msgid "Cumulative forest plot"
-msgstr ""
+msgstr "Kumulatiivne metsagraafik"
 
 msgid "Overall effect size"
-msgstr ""
+msgstr "Üldine efekti suurus"
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventsiaalanalüüs"
 
 msgid "Bayes factors effect size"
-msgstr ""
+msgstr "Efekti suuruse Bayesi faktorid"
 
 msgid "Bayes factors heterogeneity"
-msgstr ""
+msgstr "Heterogeensuse Bayesi faktorid"
 
 msgid "Posterior model probabilities"
-msgstr ""
+msgstr "Mudelite järeltõenäosused"
 
 msgid "Evidence for random effects"
-msgstr ""
+msgstr "Tõendus juhuslike efektide kasuks"
 
 msgid "Evidence for fixed effects"
-msgstr ""
+msgstr "Tõendus fikseeritud efektide kasuks"
 
 msgid "random"
-msgstr ""
+msgstr "juhuslik"
 
 msgid "fixed"
-msgstr ""
+msgstr "fikseeritud"
 
 msgid "Anecdotal"
-msgstr ""
+msgstr "Anekdootlik"
 
 msgid "Moderate"
-msgstr ""
+msgstr "Mõõdukas"
 
 msgid "Strong"
-msgstr ""
+msgstr "Tugev"
 
 msgid "Very Strong"
-msgstr ""
+msgstr "Väga tugev"
 
 msgid "Extreme"
-msgstr ""
+msgstr "Äärmuslik"
 
 msgid "Evidence for %s:"
-msgstr ""
+msgstr "Tõendus: %s"
 
 msgid "Plotting failed: The Bayes factors contain infinity."
-msgstr ""
+msgstr "Joonistamine ebaõnnestus: Bayesi faktorid sisaldavad lõpmatust."
 
 msgid "Studies"
-msgstr ""
+msgstr "Uuringud"
 
 msgid "Posterior model \n probability"
 msgstr ""
+"Mudeli \n"
+" järeltõenäosus"
 
 msgid "All standard errors/sample sizes must be positive."
-msgstr ""
+msgstr "Kõik standardvead/valimi mahud peavad olema positiivsed."
 
 msgid "The metafor package crashed with the following error: %s"
-msgstr ""
+msgstr "Pakett metafor jooksis kokku järgmise veaga: %s"
 
 msgid "Fixed and Random Effects"
-msgstr ""
+msgstr "Fikseeritud ja juhuslikud efektid"
 
 msgid "Q"
-msgstr ""
+msgstr "Q"
 
 msgid "df"
-msgstr ""
+msgstr "df"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "<em>p</em>-values are approximate."
-msgstr ""
+msgstr "<em>p</em>-väärtused on ligikaudsed."
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Kordajad"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Hinnang"
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardviga"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "Wald test."
-msgstr ""
+msgstr "Waldi test."
 
 msgid "Knapp and Hartung test adjustment."
-msgstr ""
+msgstr "Knappi ja Hartungi testi korrektsioon."
 
 msgid "Fit measures"
-msgstr ""
+msgstr "Sobivusnäitajad"
 
 msgid "Residual Heterogeneity Estimates"
-msgstr ""
+msgstr "Jääkheterogeensuse hinnangud"
 
 msgid "Parameter Covariances"
-msgstr ""
+msgstr "Parameetrite kovariatsioonid"
 
 msgid "Rank correlation test for Funnel plot asymmetry"
-msgstr ""
+msgstr "Lehtrigraafiku asümmeetria astakkorrelatsioonitest"
 
 msgid "Kendall's %s"
-msgstr ""
+msgstr "Kendalli %s"
 
 msgid "Regression test for Funnel plot asymmetry (\"Egger's test\")"
-msgstr ""
+msgstr "Lehtrigraafiku asümmeetria regressioonitest („Eggeri test“)"
 
 msgid "Influence Measures"
-msgstr ""
+msgstr "Mõjumõõdud"
 
 msgid "Std. Residual"
-msgstr ""
+msgstr "Standarditud jääk"
 
 msgid "DFFITS"
-msgstr ""
+msgstr "DFFITS"
 
 msgid "Cook's Distance"
-msgstr ""
+msgstr "Cooki kaugus"
 
 msgid "Cov. Ratio"
-msgstr ""
+msgstr "Kov. suhe"
 
 msgid "%1$s%2$s<sub>(-i)</sub>"
-msgstr ""
+msgstr "%1$s%2$s<sub>(-i)</sub>"
 
 msgid "Q<sub>E(-i)</sub>"
-msgstr ""
+msgstr "Q<sub>E(-i)</sub>"
 
 msgid "Hat"
-msgstr ""
+msgstr "Hat"
 
 msgid "Weight"
-msgstr ""
+msgstr "Kaal"
 
 msgid "File Drawer Analysis"
-msgstr ""
+msgstr "Sahtliefekti analüüs"
 
 msgid "Fail-safe N"
-msgstr ""
+msgstr "Fail-safe N"
 
 msgid "Target Significance"
-msgstr ""
+msgstr "Sihtolulisus"
 
 msgid "Observed Significance"
-msgstr ""
+msgstr "Vaadeldud olulisus"
 
 msgid "Omnibus test of Model Coefficients"
-msgstr ""
+msgstr "Mudeli kordajate omnibustest"
 
 msgid "Test of Residual Heterogeneity"
-msgstr ""
+msgstr "Jääkheterogeensuse test"
 
 msgid "The model was estimated using %1$s method."
-msgstr ""
+msgstr "Mudelit hinnati meetodiga %1$s."
 
 msgid "Log-Likelihood"
-msgstr ""
+msgstr "Logaritmiline tõepära"
 
 msgid "Deviance"
-msgstr ""
+msgstr "Hälbimus"
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "AICc"
-msgstr ""
+msgstr "AICc"
 
 msgid "I%s (%%)"
-msgstr ""
+msgstr "I%s (%%)"
 
 msgid "H%s"
-msgstr ""
+msgstr "H%s"
 
 msgid "Rank test"
-msgstr ""
+msgstr "Astaktest"
 
 msgid "Cases marked with %s are influential."
-msgstr ""
+msgstr "Tähisega %s märgitud vaatlused on mõjukad."
 
 msgid "Plot"
-msgstr ""
+msgstr "Graafik"
 
 msgid "Funnel Plot"
-msgstr ""
+msgstr "Lehtrigraafik"
 
 msgid "Log-Likelihood for %1$s%2$s"
-msgstr ""
+msgstr "Logaritmiline tõepära: %1$s%2$s"
 
 msgid "Trim-Fill Analysis"
-msgstr ""
+msgstr "Kärpimis- ja täitmisanalüüs"
 
 msgid "Diagnostic Plots"
-msgstr ""
+msgstr "Diagnostilised graafikud"
 
 msgid "Study %s"
-msgstr ""
+msgstr "Uuring %s"
 
 msgid "FE Model"
-msgstr ""
+msgstr "FE-mudel"
 
 msgid "RE Model"
-msgstr ""
+msgstr "RE-mudel"
 
 msgid "Value"
-msgstr ""
+msgstr "Väärtus"
 
 msgid "Profile Plot for"
-msgstr ""
+msgstr "Profiiligraafik:"
 
 msgid "Restricted Log-Likelihood"
-msgstr ""
+msgstr "Kitsendatud logaritmiline tõepära"
 
 msgid "Residual Value"
-msgstr ""
+msgstr "Jäägi väärtus"
 
 msgid "Radial Plot"
-msgstr ""
+msgstr "Radiaalgraafik"
 
 msgid "Stopped because k = 1."
-msgstr ""
+msgstr "Peatati, sest k = 1."
 
 msgid "Normal Q-Q Plot"
-msgstr ""
+msgstr "Normaaljaotuse Q-Q graafik"
 
 msgid "Theoretical Quantiles"
-msgstr ""
+msgstr "Teoreetilised kvantiilid"
 
 msgid "Sample Quantiles"
-msgstr ""
+msgstr "Valimi kvantiilid"
 
 msgid "Standardized Residuals"
-msgstr ""
+msgstr "Standarditud jäägid"
 
 msgid "Fitted vs. Standardized Residuals"
-msgstr ""
+msgstr "Sobitatud väärtused vs standarditud jäägid"
 
 msgid "Fitted Value"
-msgstr ""
+msgstr "Sobitatud väärtus"
 
 msgid "Standardized Residual"
-msgstr ""
+msgstr "Standarditud jääk"
 
 msgid "The model should contain at least one predictor or an intercept."
-msgstr ""
+msgstr "Mudel peaks sisaldama vähemalt üht prediktorit või vabaliiget."
 
 msgid "FE"
-msgstr ""
+msgstr "FE"
 
 msgid "ML"
-msgstr ""
+msgstr "ML"
 
 msgid "REML"
-msgstr ""
+msgstr "REML"
 
 msgid "DL"
-msgstr ""
+msgstr "DL"
 
 msgid "HE"
-msgstr ""
+msgstr "HE"
 
 msgid "HS"
-msgstr ""
+msgstr "HS"
 
 msgid "SJ"
-msgstr ""
+msgstr "SJ"
 
 msgid "EB"
-msgstr ""
+msgstr "EB"
 
 msgid "PM"
-msgstr ""
+msgstr "PM"
 
 msgid "%g%% Confidence Interval"
-msgstr ""
+msgstr "%g%% usaldusvahemik"
 
 msgid "The effect size does not lie within the confidence interval in one of the specified studies."
-msgstr ""
+msgstr "Ühes määratud uuringus ei jää efekti suurus usaldusvahemiku sisse."
 
 msgid "One of the specified studies has a negative standard error."
-msgstr ""
+msgstr "Ühel määratud uuringul on negatiivne standardviga."
 
 msgid "All specified frequencies need to be larger than zero."
-msgstr ""
+msgstr "Kõik määratud sagedused peavad olema nullist suuremad."
 
 msgid "The number of events must be lower than the number of observations."
-msgstr ""
+msgstr "Sündmuste arv peab olema vaatluste arvust väiksem."
 
 msgid "Meta-Analyses"
-msgstr ""
+msgstr "Metaanalüüsid"
 
 msgid "Meta-Analysis"
-msgstr ""
+msgstr "Metaanalüüs"
 
 msgid "Year"
-msgstr ""
+msgstr "Aasta"
 
 msgid "Number of studies"
-msgstr ""
+msgstr "Uuringute arv"
 
 msgid "Outcome"
-msgstr ""
+msgstr "Tulem"
 
 msgid "Plotting not possible: Number of observations is < 3."
-msgstr ""
+msgstr "Joonistamine pole võimalik: vaatluste arv on < 3."
 
 msgid "Sample Size"
-msgstr ""
+msgstr "Valimi maht"
 
 msgid "%1$i %2$s not shown in the search results (the limit is %3$i). Please, narrow your search terms."
 msgstr ""
+"%1$i %2$s ei kuvata otsingutulemustes (piirang on %3$i). Palun kitsendage "
+"otsingusõnu."
 
 msgid "There is no matching meta-analysis title for the specified text search"
-msgstr ""
+msgstr "Määratud tekstiotsingule ei vasta ühegi metaanalüüsi pealkiri"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "Peto's Odds Ratio"
-msgstr ""
+msgstr "Peto šansside suhe"
 
 msgid "Risk Difference"
-msgstr ""
+msgstr "Riskide vahe"
 
 msgid "Risk Ratio"
-msgstr ""
+msgstr "Riskide suhe"
 
 msgid "Log(Odds Ratio)"
-msgstr ""
+msgstr "Log(šansside suhe)"
 
 msgid "Log(Peto's Odds Ratio)"
-msgstr ""
+msgstr "Log(Peto šansside suhe)"
 
 msgid "Log(Risk Ratio)"
-msgstr ""
+msgstr "Log(riskide suhe)"
 
 msgid "Please note that the default prior distributions for the effect sizes and heterogeneity were not developed for dichotomous outcomes. As a consequence, the Bayes factors for the presence/absence of the effect/heterogeneity are not guaranteed to behave well."
 msgstr ""
+"Pange tähele, et efekti suuruste ja heterogeensuse vaikimisi eeljaotused ei "
+"ole välja töötatud dihhotoomsete tulemite jaoks. Seetõttu ei ole tagatud, et "
+"efekti/heterogeensuse olemasolu/puudumise Bayesi faktorid käituvad hästi."
 
 msgid "At least two effect size estimates are required to compute a meta-analysis."
 msgstr ""
+"Metaanalüüsi arvutamiseks on vaja vähemalt kaht efekti suuruse hinnangut."
 
 msgid "Transformed Coefficients: %1$s"
-msgstr ""
+msgstr "Teisendatud kordajad: %1$s"
 
 msgid "Transformed Posterior Estimates per Model: %1$s"
-msgstr ""
+msgstr "Teisendatud järeljaotuse hinnangud mudelite kaupa: %1$s"
 
 msgid "%g%% Credible Interval"
-msgstr ""
+msgstr "%g%% usutavusvahemik"
