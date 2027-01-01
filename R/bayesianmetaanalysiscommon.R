@@ -712,7 +712,7 @@
     model <- c(modelFixedH0, modelFixedH1)
   }
   if(options$model == "random"){
-    model <- c(modelRandomH0, "Random H\u2081")
+    model <- c(modelRandomH0, modelRandomH1)
   }
   if(options$model == "constrainedRandom"){
     model <- c(modelFixedH0, modelFixedH1, modelOrderedH1, modelRandomH1)
