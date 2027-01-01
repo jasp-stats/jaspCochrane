@@ -16,6 +16,11 @@
 
 # jaspCochrane (development version)
 
+## Fixed
+- Use translated random-effect model names in model averaging and random-effects-only tables, and the module translation domain for evidence captions.
+- Keep plotmath spacing outside translation keys so profile plot labels match their catalogue entries.
+
+
 
 
 ---

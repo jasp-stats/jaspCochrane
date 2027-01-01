@@ -706,13 +706,13 @@
   modelOrderedH1 <- gettextf("Ordered H%s", "\u2081")
 
   if(options$model == "averaging"){
-    model <- c(modelFixedH0, modelFixedH1, modelRandomH0, "Random H\u2081")
+    model <- c(modelFixedH0, modelFixedH1, modelRandomH0, modelRandomH1)
   }
   if(options$model == "fixed"){
     model <- c(modelFixedH0, modelFixedH1)
   }
   if(options$model == "random"){
-    model <- c(modelRandomH0, "Random H\u2081")
+    model <- c(modelRandomH0, modelRandomH1)
   }
   if(options$model == "constrainedRandom"){
     model <- c(modelFixedH0, modelFixedH1, modelOrderedH1, modelRandomH1)
@@ -1706,7 +1706,7 @@
     idx               <- findInterval(BF, c(1, 3, 10, 30, 100), rightmost.closed = FALSE)
     evidenceLevel     <- jaspGraphs:::fixTranslationForExpression(allEvidenceLabels[idx])
 
-    evidenceFor <- gettextf("Evidence for %s:", modelEvidence, domain="R-jaspGraphs")
+    evidenceFor <- gettextf("Evidence for %s:", modelEvidence)
     evidenceFor <- jaspGraphs:::fixTranslationForExpression(evidenceFor)
     evidenceTxt <- jaspGraphs:::parseThis(c(evidenceLevel, evidenceFor))
   }

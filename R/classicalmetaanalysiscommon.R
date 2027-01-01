@@ -866,8 +866,8 @@
     lls[i] <- c(logLik(res))
   }
 
-  xlab         <- bquote(paste(tau^2, .(gettext(" Value"))))
-  title        <- bquote(paste(.(gettext("Profile Plot for ")), tau^2))
+  xlab         <- bquote(paste(tau^2, " ", .(gettext("Value"))))
+  title        <- bquote(paste(.(gettext("Profile Plot for")), " ", tau^2))
   profile.data <- data.frame(tau2 = vcs, ll = lls)
 
   ylim <- c(min(lls, logLik(x)[1]), max(lls, logLik(x)[1] + 0.001*abs(logLik(x)[1])))
