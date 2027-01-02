@@ -10,7 +10,7 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
 "jaspcochrane-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-30 19:20+0000\n"
+"PO-Revision-Date: 2027-01-02 10:51+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
@@ -249,7 +249,7 @@ msgstr "Skattningsinställningar (MCMC)"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "samples:"
-msgstr "dragningar:"
+msgstr "stickprov:"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "chains:"
@@ -397,7 +397,7 @@ msgstr "Lägg till posteriorfördelningar för fasta och slumpmässiga effekter"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Shade 95% CI"
-msgstr "Skugga trovärdighetsintervallet på 95 %"
+msgstr "Skugga konfidensintervallet på 95 %"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Sequential plot"
@@ -421,11 +421,11 @@ msgstr "Effektstorlek"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Cauchy"
-msgstr "Cauchy"
+msgstr "Cauchyfördelning"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "location:"
-msgstr "lägesparameter:"
+msgstr "läge:"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "scale:"
@@ -517,7 +517,7 @@ msgstr "Fail-safe N"
 
 msgctxt "ClassicalMetaAnalysisDiagnostics|"
 msgid "Casewise diagnostics"
-msgstr "Diagnostik per observation"
+msgstr "Fallvisa diagnostiska mått"
 
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Method"
